@@ -104,7 +104,7 @@ Not every team has all folders — it depends on what evidence was collected. Th
 <details>
 <summary><img src="assets/readme-polish/section-02.svg" width="26" height="24" alt="" />&nbsp; <strong>Collection methodology</strong></summary>
 
-> **We do NOT hack, attack, bruteforce, or compromise any systems.**
+> **We do NOT hack, attack, brute-force, or compromise any systems.**
 
 All data is collected through **passive intelligence gathering**:
 
